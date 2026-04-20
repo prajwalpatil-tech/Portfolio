@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prajwal Patil — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">PP<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <!-- Animated BG blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="hero-content reveal">
+      <p class="hero-greeting">👋 Hello, I'm</p>
+      <h1 class="hero-name">Prajwal Patil</h1>
+      <h2 class="hero-role">
+        I'm a&nbsp;<span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-tagline">
+        Computer Engineering student passionate about building meaningful software —<br/>
+        from web apps to ML solutions.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-ghost">Let's Connect</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/prajwal-patil-13a676388" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:prajwalpatil2206@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/prajwalpatil-tech" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE SEPARATOR ===== -->
+  <div class="wave-sep wave-down">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--surface)"/>
+    </svg>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">Who I Am</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Prajwal Iragonda Patil</strong>, a B.Tech Computer Engineering student at
+            <strong>Rajarambapu Institute of Technology</strong>, Sangli, currently maintaining a
+            CGPA of <strong>7.95</strong>. I have a strong foundation in data structures & algorithms,
+            full-stack web development, and machine learning.
+          </p>
+          <p>
+            I love turning complex problems into elegant solutions — whether that's building a full-stack
+            furniture shop platform, developing an IoT safety system with Arduino, or crafting ML tools on Kaggle.
+          </p>
+          <p>
+            Beyond code, I'm an active member of <strong>Oyster Code Club, RIT</strong>, where I manage
+            and campaign events, and participate in competitive coding challenges.
+          </p>
+          <div class="about-stats">
+
+            <div class="stat-item"><span class="stat-num">3+</span><span class="stat-label">Projects Built</span></div>
+            <div class="stat-item"><span class="stat-num">7.95</span><span class="stat-label">Current CGPA</span></div>
+          </div>
+        </div>
+
+        <div class="about-cards reveal delay-1">
+          <div class="info-card glass">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><span>Location</span><strong>Maharashtra, India</strong></div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-envelope"></i>
+            <div><span>Email</span><strong>prajwalpatil2206@gmail.com</strong></div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-graduation-cap"></i>
+            <div><span>Degree</span><strong>B.Tech Computer Engineering</strong></div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-briefcase"></i>
+            <div><span>Availability</span><strong>Open to Internships</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE SEPARATOR ===== -->
+  <div class="wave-sep wave-up">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,0 1080,80 1440,40 L1440,0 L0,0 Z" fill="var(--surface)"/>
+    </svg>
+  </div>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-label reveal">What I Know</div>
+      <h2 class="section-title reveal">Technical Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category glass reveal">
+          <h3><i class="fas fa-code"></i> Languages</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Java</span><span>80%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Python</span><span>75%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>C</span><span>70%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>SQL</span><span>65%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>HTML/CSS</span><span>85%</span></div>
+              <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal delay-1">
+          <h3><i class="fas fa-layer-group"></i> Domains</h3>
+          <div class="domain-tags">
+            <span class="tag">Web Development</span>
+            <span class="tag">Data Structures & Algorithms</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Full-Stack Development</span>
+            <span class="tag">IoT / Arduino</span>
+            <span class="tag">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal delay-2">
+          <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+          <div class="domain-tags">
+
+            <span class="tag tag-alt">Kaggle</span>
+            <span class="tag tag-alt">Arduino IDE</span>
+            <span class="tag tag-alt">VS Code</span>
+            <span class="tag tag-alt">Git & GitHub</span>
+            <span class="tag tag-alt">MySQL</span>
+            <span class="tag tag-alt">Python (Pandas/NumPy)</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal delay-3">
+          <h3><i class="fas fa-users"></i> Soft Skills</h3>
+          <div class="domain-tags">
+            <span class="tag tag-soft">Leadership</span>
+            <span class="tag tag-soft">Communication</span>
+            <span class="tag tag-soft">Team Management</span>
+            <span class="tag tag-soft">Time Management</span>
+            <span class="tag tag-soft">Problem Solving</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE SEPARATOR ===== -->
+  <div class="wave-sep wave-down">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--surface)"/>
+    </svg>
+  </div>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-label reveal">What I've Built</div>
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass reveal">
+          <div class="project-accent accent-main"></div>
+          <div class="project-icon"><i class="fas fa-motorcycle"></i></div>
+          <h3>Rental Bike Speed Control System</h3>
+          <p>A smart IoT system to detect overspeeding in rental and personal bikes using Arduino. Features real-time alerts and penalty tracking for improved road safety and fleet monitoring.</p>
+          <div class="project-tags">
+            <span>Arduino</span><span>IoT</span><span>Embedded C</span><span>Safety Systems</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass reveal delay-1">
+          <div class="project-accent accent-main"></div>
+          <div class="project-icon"><i class="fas fa-leaf"></i></div>
+          <h3>EVS Carbon Footprint Calculator</h3>
+          <p>A user-friendly Kaggle ML tool to estimate and analyze individual carbon emissions based on daily activities. Promotes environmental awareness through data-driven insights.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Machine Learning</span><span>Kaggle</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass reveal delay-2">
+          <div class="project-accent accent-main"></div>
+          <div class="project-icon"><i class="fas fa-couch"></i></div>
+          <h3>Furniture Shop Website</h3>
+          <p>A full-stack professional e-commerce website with frontend, backend, and database integration. Features product listings, user interface design, and seamless online interaction capabilities.</p>
+          <div class="project-tags">
+            <span>HTML/CSS</span><span>JavaScript</span><span>Backend</span><span>SQL</span><span>Full-Stack</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE SEPARATOR ===== -->
+  <div class="wave-sep wave-up">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,0 1080,80 1440,40 L1440,0 L0,0 Z" fill="var(--surface)"/>
+    </svg>
+  </div>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-label reveal">My Journey</div>
+      <h2 class="section-title reveal">Education</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-university"></i></div>
+          <div class="timeline-card glass">
+            <div class="timeline-year">2026 – Present</div>
+            <h3>B.Tech in Computer Engineering</h3>
+            <p class="timeline-inst"><i class="fas fa-map-marker-alt"></i> Rajarambapu Institute of Technology, Sangli, Maharashtra</p>
+            <div class="timeline-badge">CGPA: 7.95</div>
+            <p>Studying core computer science subjects including data structures, algorithms, operating systems, databases, and software engineering. Active member of Oyster Code Club.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS / ACHIEVEMENTS ===== -->
+  <section class="section cert-section" id="certifications">
+    <div class="container">
+      <div class="section-label reveal">Recognition</div>
+      <h2 class="section-title reveal">Achievements & Certifications</h2>
+
+      <div class="cert-grid">
+
+        <div class="cert-card glass reveal">
+          <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+          <div class="cert-content">
+            <span class="cert-date">April 2026</span>
+            <h3>D.Y. Patil Webathon</h3>
+            <p>Served as <strong>Team Leader</strong> in this prestigious web development hackathon — showcasing leadership under pressure and full-stack delivery skills.</p>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal delay-1">
+          <div class="cert-icon"><i class="fas fa-lightbulb"></i></div>
+          <div class="cert-content">
+            <span class="cert-date">Oct 2024</span>
+            <h3>Adominia — Product Pitch Competition</h3>
+            <p>Participated in <strong>Adominia</strong>, a product pitching competition organized by the MBA Department, gaining experience in ideation, presentation, and market analysis.</p>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal delay-2">
+          <div class="cert-icon"><i class="fas fa-users"></i></div>
+          <div class="cert-content">
+            <span class="cert-date">April 2025 – Present</span>
+            <h3>Oyster Code Club, RIT</h3>
+            <p>Active Coding Club Member — managed and campaigned events like <strong>Domainophile</strong> and <strong>C Marathon</strong>. Regularly competes in coding challenges.</p>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE SEPARATOR ===== -->
+  <div class="wave-sep wave-down">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--surface)"/>
+    </svg>
+  </div>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Get In Touch</div>
+      <h2 class="section-title reveal">Contact Me</h2>
+      <p class="contact-sub reveal">
+        I'm currently open to internship opportunities and collaborations.<br/>
+        Feel free to reach out — I'll get back to you as soon as possible!
+      </p>
+
+      <div class="contact-grid">
+
+        <div class="contact-cards-container reveal">
+          <a href="mailto:prajwalpatil2206@gmail.com" class="contact-card glass compact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-text">prajwalpatil2206@gmail.com</div>
+          </a>
+          <a href="https://www.linkedin.com/in/prajwal-patil-13a676388" target="_blank" rel="noopener" class="contact-card glass compact-card">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-text">LinkedIn Profile</div>
+          </a>
+          <a href="https://github.com/prajwalpatil-tech" target="_blank" rel="noopener" class="contact-card glass compact-card">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-text">GitHub Repositories</div>
+          </a>
+        </div>
+
+        <div class="contact-form-wrap glass reveal delay-1">
+          <h3>Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Sanket Patil" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="sanketpatil@gmail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hi Prajwal, I'd love to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span id="btnText">Send Message <i class="fas fa-paper-plane"></i></span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">PP<span class="dot">.</span></div>
+        <p>Designed & Developed by <strong>Prajwal Patil</strong></p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/prajwal-patil-13a676388" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:prajwalpatil2206@gmail.com" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/prajwalpatil-tech" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Prajwal Patil. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
